@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Night Watch — Byte City Bank Real-Time Fraud Rule Engine
 
 Solution for **RUET CSE Fest 2K27 AI Hackathon (Preliminary: Night Watch)**.
@@ -25,3 +26,7 @@ gunicorn -w 1 --threads 128 --timeout 30 -b 0.0.0.0:$PORT app:app
 
 ## AI Coding Assistants Used
 - Google Antigravity (Gemini) — used for architecture design, rule-compiler/engine implementation, and test generation.
+=======
+# night-watch_teamRover
+Byte City Night Watch fraud detection API
+>>>>>>> origin/main
